@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streaming kyutt - Streaming Web</title>
+    <!-- CSS Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- CSS Custom -->
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <nav>
+        <div class="nav-left">
+            <img src="poster_film/kyuttt-removebg-preview.png" alt="Logo Streaming kyutt" style="height: 60px; width: auto;">
+            <div class="nav-links">
+                <a href="#">Rumah</a>
+                <a href="#">Baru</a>
+                <a href="#" style="color: white; font-weight: bold;">Populer</a>
+                <a href="#">Daftar</a>
+            </div>
+        </div>
+<div class="search-bar">
+    <input type="text" placeholder="Cari judul film atau serial...">
+    <button type="button">Search</button>
+</div>
+        <div class="nav-right">
+            <button class="btn-login" data-bs-toggle="modal" data-bs-target="#loginModal">Masuk</button>
+        </div>
+    </nav>
+
+    <!-- Hero Carousel Bootstrap -->
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3500">
+        
+        <!-- Titik Indikator Slide -->
+        <div class="carousel-indicators custom-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        </div>
+
+        <!-- Isi Slide Banner -->
+        <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <div class="hero-banner" style="background-image: linear-gradient(to top, #0a0a0c 5%, transparent 35%), linear-gradient(to right, rgba(10, 10, 12, 0.95) 25%, rgba(10, 10, 12, 0.4) 65%, transparent 100%), url('poster_film/jaring2.jpg');">
+                    <div class="hero-content">
+                        <h1>Selamat datang di Streaming kyutt</h1>
+                        <p class="hero-meta">Selasa, 24 November • Streaming Gratis & Berlangganan</p>
+                        <p class="hero-desc">Temukan tempat menonton film & serial TV favorit Anda di Indonesia dengan mudah. Pilih penyedia favorit dan lihat tayangan terbaru.</p>
+                        <div class="hero-buttons">
+                            <button class="btn-play">▶ Tonton Sekarang</button>
+                            <button class="btn-list">+ Daftar Tontonan</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <div class="hero-banner" style="background-image: linear-gradient(to top, #0a0a0c 5%, transparent 35%), linear-gradient(to right, rgba(10, 10, 12, 0.95) 25%, rgba(10, 10, 12, 0.4) 65%, transparent 100%), url('poster_film/zona_merah.jpg');">
+                    <div class="hero-content">
+                        <h1>Zona Merah</h1>
+                        <p class="hero-meta">Serial Original • Thriller & Action</p>
+                        <p class="hero-desc">Wabah misterius melanda sebuah kota kecil. Sekelompok warga harus berjuang bertahan hidup di tengah kekacauan.</p>
+                        <div class="hero-buttons">
+                            <button class="btn-play">▶ Tonton Sekarang</button>
+                            <button class="btn-list">+ Daftar Tontonan</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <div class="hero-banner" style="background-image: linear-gradient(to top, #0a0a0c 5%, transparent 35%), linear-gradient(to right, rgba(10, 10, 12, 0.95) 25%, rgba(10, 10, 12, 0.4) 65%, transparent 100%), url('https://indonesiaexpat.id/wp-content/uploads/2024/12/1-Kakak-7-Ponakan.jpg');">
+                    <div class="hero-content">
+                        <h1>1 Kakak 7 Ponakan</h1>
+                        <p class="hero-meta">Film Pilihan • Drama & Fantasi</p>
+                        <p class="hero-desc">1 Kakak 7 Ponakan bercerita mengenai tragedi yang menimpa keluarga seorang mahasiswa arsitektur yang sedang menanti kelulusannya.</p>
+                        <div class="hero-buttons">
+                            <button class="btn-play">▶ Tonton Sekarang</button>
+                            <button class="btn-list">+ Daftar Tontonan</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tombol Panah Geser Kiri & Kanan -->
+        <button class="slider-btn prev-btn" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">&#10094;</button>
+        <button class="slider-btn next-btn" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">&#10095;</button>
+    </div>
+
+    <!-- Konten Utama -->
+    <main>
+        <!-- Kategori Genre -->
+        <section class="genre-pills">
+            <span class="pill active">Semua Genre</span>
+            <span class="pill">Action</span>
+            <span class="pill">Drama</span>
+            <span class="pill">Komedi</span>
+            <span class="pill">Horor</span>
+            <span class="pill">Sci-Fi</span>
+            <span class="pill">Romantis</span>
+        </section>
+
+        <!-- Tab Filter -->
+        <section class="filters-container">
+            <div class="filter-tabs">
+                <span class="active">Semua</span>
+                <span>Film</span>
+                <span>Acara TV</span>
+            </div>
+        </section>
+
+        <div class="movie-count">Film terbaik yang kami sudah buat</div>
+
+        <!-- Grid Film -->
+        <section class="movie-grid">
+            <div class="movie-card">
+                <img src="poster_film/laba_laba.jpg" alt="Spiderman 2002" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Spiderman 2002</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="poster_film/zona_merah.jpg" alt="Zona Merah" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Zona Merah</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="bridge.webp" alt="Bridge to Terabithia (2007)" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Bridge to Terabithia (2007)</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="poster_film/days.jpg" alt="(500) Days of Summer" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">(500) Days of Summer</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="truman.webp" alt="The Truman Show (1998)" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">The Truman Show (1998)</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="grenn.webp" alt="The Green Mile (1999)" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">The Green Mile (1999)</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="thingh.webp" alt="10 Things I Hate About You (1999)" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">10 Things I Hate About You (1999)</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="poster_film/hunger.jpg" alt="The Hunger Games Movies, Ranked" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">The Hunger Games Movies, Ranked</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="poster_film/narnia.jpg" alt="The First Narnia" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">The First Narnia</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/original/jovYcdphM8rI01aI4aIDIngk5Z2.jpg" alt="Cruella (2021)" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Cruella (2021)</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://media.harrypotterfanzone.com/philosophers-stone-20-years-of-movie-magic-poster.jpg" alt="Harry Potter" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Harry Potter</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://static1.colliderimages.com/wordpress/wp-content/uploads/2022/10/enola-holmes.jpg" alt="Enola Holmes 2" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Enola Holmes 2</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://static2.showtimes.com/poster/660x980/the-secret-garden-146023.jpg" alt="The Secret Garden" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">The Secret Garden</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://www.shockya.com/news/wp-content/uploads/maze-runner-poster.jpg" alt="Maze Runner" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Maze Runner</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://i.pinimg.com/originals/c6/3e/2a/c63e2a5e13afdd13c292d2ebe8248af4.jpg" alt="Anne With An E" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Anne With An E</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/original/32AyWURtQXFYkWHKh6adYgWFfMk.jpg" alt="Little Women" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Little Women</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/original/hVGzU0TUM6klCeXbhumo6QEPsKp.jpg" alt="Ready Player One (2018)" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Ready Player One (2018)</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://www.mamaxxi.com/wp-content/uploads/2016/09/miss-peregrines-home-for-peculiar-children-3.jpg" alt="Miss Peregrine's Home For Peculiar Children de Tim Burton" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Miss Peregrine's Home For Peculiar Children de Tim Burton</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://www.themoviedb.org/t/p/original/8exPgs8jLGh26BGSrAyHa9MeFyO.jpg" alt="She's the Man (2006)" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">She's the Man (2006)</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://m.media-amazon.com/images/M/MV5BMTQ2NjE4NDE2NV5BMl5BanBnXkFtZTgwOTcwNDE5NzE@._V1_FMjpg_UX1000_.jpg" alt="Me Before You" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Me Before You</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://i.pinimg.com/originals/5d/69/d0/5d69d0c8d8e502503660774c1d9732e6.jpg" alt="Divergent" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Divergent</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://cdn11.bigcommerce.com/s-yzgoj/images/stencil/1280x1280/products/2884769/5899491/MOVIF9443__79149.1679556871.jpg?c=2" alt="White Chicks" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">White Chicks</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/original/b9CeobiihCx1uG1tpw8hXmpi7nm.jpg" alt="The Greatest Showman (2017)" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">The Greatest Showman (2017)</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2024/07/pee-mak-2013-poster.jpg" alt="PEE MAK" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">PEE MAK</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/original/erk39dfwGAIEVg0UQ9jkximdUiF.jpg" alt="Nevertheless" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Nevertheless</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://indonesiaexpat.id/wp-content/uploads/2024/12/1-Kakak-7-Ponakan.jpg" alt="1 Kakak 7 Ponakan" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">1 Kakak 7 Ponakan</div>
+                    <div class="tag">film</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://4.bp.blogspot.com/-lRZv5f4ikWw/XDs7BLCfE1I/AAAAAAAAHY4/JVeMebZXaIkh-xb7BIV_PseclpewLdXngCLcBGAs/s1600/Upin%2Bdan%2BIpin%2BKeris%2BSiamang%2BTunggal.jpg" alt="Upin dan Ipin: Keris Siamang Tunggal" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Upin dan Ipin: Keris Siamang Tunggal</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://cdn1-production-images-kly.akamaized.net/S9K_Mg6no3T1lHcLbIz8SyHDusg=/640x853/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/9298627/original/036556600_1784178017-suanggi.jpeg" alt="Suanggi" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Suanggi</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://www.cinemaclock.com/images/posters/1000x1500/69/dilan-1990-2018-i-movie-poster.jpg" alt="Dilan 1990" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">Dilan 1990</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://cityonfire.com/wp-content/uploads/2022/11/The-Big-4.jpg" alt="The Big 4" class="movie-poster">
+                <div class="movie-info">
+                    <div class="movie-title">The Big 4</div>
+                    <div class="tag">televisi</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Popup Login -->
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content custom-modal">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold text-white">Masuk ke Streaming kyutt</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-3">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label text-secondary small">Email atau Nomor HP</label>
+                            <input type="text" class="form-control custom-input" placeholder="contoh@email.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-secondary small">Kata Sandi</label>
+                            <input type="password" class="form-control custom-input" placeholder="Masukkan kata sandi">
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="ingatSaya">
+                                <label class="form-check-label text-secondary small" for="ingatSaya">Ingat saya</label>
+                            </div>
+                            <a href="#" class="text-warning small text-decoration-none">Lupa sandi?</a>
+                        </div>
+                        <button type="button" class="btn btn-warning w-100 fw-bold rounded-pill py-2" data-bs-dismiss="modal">Masuk</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script Bootstrap 5 & Custom JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
